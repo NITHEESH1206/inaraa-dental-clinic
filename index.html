@@ -1,0 +1,1390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#0EA5B7" />
+<title>Inaraa Dental Clinic — Best Pediatric, Implant & Cosmetic Dentist in Coimbatore</title>
+<meta name="description" content="Inaraa Dental Clinic in Coimbatore — gentle, advanced dental care for the whole family. Pediatric, Orthodontic, Implant & Cosmetic Dentistry by Dr. Shruthi Suguna. Rated 4.9★." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui'],
+          display: ['Fraunces', 'ui-serif', 'Georgia']
+        },
+        colors: {
+          ink: {
+            900: '#0B1220',
+            800: '#0F172A',
+            700: '#1E293B',
+            500: '#475569',
+            400: '#64748B',
+            300: '#94A3B8'
+          },
+          mist: {
+            50:  '#F6FBFD',
+            100: '#EAF5F9',
+            200: '#D6ECF3'
+          },
+          brand: {
+            50:  '#ECFEFF',
+            100: '#CFFAFE',
+            200: '#A5F3FC',
+            400: '#22D3EE',
+            500: '#0EA5B7',
+            600: '#0891A4',
+            700: '#0E7490',
+            800: '#155E75'
+          },
+          ocean: {
+            500: '#3B82F6',
+            600: '#2563EB',
+            700: '#1D4ED8'
+          }
+        },
+        boxShadow: {
+          card: '0 10px 40px -15px rgba(15, 76, 92, 0.18)',
+          soft: '0 6px 24px -10px rgba(15, 76, 92, 0.18)',
+          ring: '0 0 0 8px rgba(14,165,183,0.10)'
+        },
+        borderRadius: {
+          '4xl': '2rem',
+          '5xl': '2.5rem'
+        }
+      }
+    }
+  }
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    background:
+      radial-gradient(1200px 600px at -10% -20%, #E6FBFD 0%, transparent 60%),
+      radial-gradient(900px 500px at 110% 10%, #EAF3FE 0%, transparent 55%),
+      #ffffff;
+    color: #0F172A;
+    font-feature-settings: "ss01","cv11";
+  }
+  .font-display { letter-spacing: -0.02em; }
+  .gradient-text {
+    background: linear-gradient(135deg, #0EA5B7 0%, #2563EB 60%, #14B8A6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .glass {
+    background: rgba(255,255,255,0.65);
+    backdrop-filter: saturate(160%) blur(14px);
+    -webkit-backdrop-filter: saturate(160%) blur(14px);
+    border: 1px solid rgba(255,255,255,0.6);
+  }
+  .ring-soft { box-shadow: 0 0 0 1px rgba(14,165,183,.15); }
+
+  /* Subtle grid background for hero */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgba(15,76,92,0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15,76,92,0.06) 1px, transparent 1px);
+    background-size: 38px 38px;
+    mask-image: radial-gradient(ellipse 70% 70% at 50% 30%, #000 60%, transparent 100%);
+  }
+
+  /* Floating animations */
+  @keyframes float-y { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
+  @keyframes float-y-lg { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-18px) } }
+  @keyframes float-rot { 0%,100% { transform: translateY(0) rotate(-6deg) } 50% { transform: translateY(-8px) rotate(-2deg) } }
+  @keyframes pulse-ring {
+    0% { box-shadow: 0 0 0 0 rgba(14,165,183,.45) }
+    70% { box-shadow: 0 0 0 18px rgba(14,165,183,0) }
+    100% { box-shadow: 0 0 0 0 rgba(14,165,183,0) }
+  }
+  @keyframes shimmer {
+    0% { background-position: -200% 0 } 100% { background-position: 200% 0 }
+  }
+  @keyframes marquee { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+  @keyframes spin-slow { to { transform: rotate(360deg) } }
+
+  .anim-float { animation: float-y 6s ease-in-out infinite; }
+  .anim-float-lg { animation: float-y-lg 8s ease-in-out infinite; }
+  .anim-float-rot { animation: float-rot 7s ease-in-out infinite; }
+  .anim-pulse-ring { animation: pulse-ring 2.4s infinite; }
+  .anim-marquee { animation: marquee 40s linear infinite; }
+  .anim-spin-slow { animation: spin-slow 22s linear infinite; }
+
+  /* Reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  .reveal-stagger > * { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal-stagger.in > *:nth-child(1) { opacity:1; transform:none; transition-delay: .05s }
+  .reveal-stagger.in > *:nth-child(2) { opacity:1; transform:none; transition-delay: .12s }
+  .reveal-stagger.in > *:nth-child(3) { opacity:1; transform:none; transition-delay: .19s }
+  .reveal-stagger.in > *:nth-child(4) { opacity:1; transform:none; transition-delay: .26s }
+  .reveal-stagger.in > *:nth-child(5) { opacity:1; transform:none; transition-delay: .33s }
+  .reveal-stagger.in > *:nth-child(6) { opacity:1; transform:none; transition-delay: .40s }
+  .reveal-stagger.in > *:nth-child(7) { opacity:1; transform:none; transition-delay: .47s }
+  .reveal-stagger.in > *:nth-child(8) { opacity:1; transform:none; transition-delay: .54s }
+
+  /* Service / feature card hover */
+  .lift { transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s ease; }
+  .lift:hover { transform: translateY(-6px); box-shadow: 0 25px 60px -25px rgba(15,76,92,0.25); }
+
+  .icon-wrap {
+    background: linear-gradient(135deg, #ECFEFF 0%, #E0F2FE 100%);
+    color: #0E7490;
+    border: 1px solid #CFFAFE;
+  }
+  .lift:hover .icon-wrap {
+    background: linear-gradient(135deg, #0EA5B7 0%, #2563EB 100%);
+    color: white;
+    border-color: transparent;
+  }
+  .icon-wrap, .lift:hover .icon-wrap { transition: all .35s ease; }
+
+  /* Marquee fade edges */
+  .marquee-mask {
+    mask-image: linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+  }
+
+  /* Gallery hover */
+  .gallery-item img { transition: transform .8s cubic-bezier(.2,.7,.2,1), filter .5s ease; }
+  .gallery-item:hover img { transform: scale(1.08); filter: saturate(1.05); }
+
+  /* Header on scroll */
+  .header-scrolled { background: rgba(255,255,255,0.85); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(15,76,92,0.08); }
+
+  /* Buttons */
+  .btn-primary {
+    background-image: linear-gradient(135deg, #0EA5B7 0%, #2563EB 100%);
+    color: white;
+    transition: transform .2s ease, box-shadow .25s ease, filter .25s ease;
+    box-shadow: 0 12px 30px -10px rgba(14,165,183,.55);
+  }
+  .btn-primary:hover { transform: translateY(-2px); filter: brightness(1.05); box-shadow: 0 18px 40px -12px rgba(14,165,183,.7); }
+  .btn-ghost {
+    border: 1px solid rgba(15,76,92,0.15);
+    color: #0F172A;
+    transition: all .25s ease;
+    background: white;
+  }
+  .btn-ghost:hover { border-color: #0EA5B7; color: #0E7490; transform: translateY(-2px); }
+
+  /* Form */
+  .field {
+    background: white;
+    border: 1px solid #E2E8F0;
+    transition: border-color .2s ease, box-shadow .2s ease;
+  }
+  .field:focus { outline: none; border-color: #0EA5B7; box-shadow: 0 0 0 4px rgba(14,165,183,0.15); }
+
+  /* Star rating */
+  .star { color: #F59E0B; }
+
+  /* Testimonial track */
+  .t-track { display:flex; gap: 1.25rem; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+
+  /* Hide scrollbar */
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+  /* Decorative blob */
+  .blob {
+    background: conic-gradient(from 90deg at 50% 50%, #A5F3FC, #93C5FD, #99F6E4, #A5F3FC);
+    filter: blur(40px);
+    opacity: .55;
+  }
+
+  /* Sticky mobile cta */
+  .mobile-cta { box-shadow: 0 -10px 30px -10px rgba(15,76,92,.18); }
+
+  /* Avatar gradient backgrounds */
+  .avatar-g1 { background: linear-gradient(135deg, #fbcfe8, #c7d2fe); }
+  .avatar-g2 { background: linear-gradient(135deg, #bae6fd, #a7f3d0); }
+  .avatar-g3 { background: linear-gradient(135deg, #fde68a, #fda4af); }
+  .avatar-g4 { background: linear-gradient(135deg, #c4b5fd, #a5f3fc); }
+  .avatar-g5 { background: linear-gradient(135deg, #fecaca, #fde68a); }
+
+  /* Section heading underline */
+  .eyebrow {
+    display: inline-flex; align-items:center; gap:.5rem;
+    font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; font-weight:700;
+    color:#0E7490;
+    background: #ECFEFF;
+    padding:.4rem .75rem; border-radius:9999px; border:1px solid #CFFAFE;
+  }
+
+  /* Tooth logo */
+  .logo-mark {
+    background: linear-gradient(135deg, #0EA5B7, #2563EB);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+
+  /* Selection */
+  ::selection { background: #0EA5B7; color: white; }
+
+  /* Reduce motion */
+  @media (prefers-reduced-motion: reduce) {
+    .anim-float, .anim-float-lg, .anim-float-rot, .anim-pulse-ring, .anim-marquee, .anim-spin-slow { animation: none !important; }
+    .reveal, .reveal-stagger > * { transition: none !important; opacity: 1 !important; transform: none !important; }
+  }
+</style>
+</head>
+<body class="font-sans antialiased text-ink-800 selection:bg-brand-500 selection:text-white">
+
+<!-- ============== HEADER ============== -->
+<header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <nav class="flex items-center justify-between h-16 lg:h-20">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="relative inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-ocean-600 shadow-soft">
+          <!-- Tooth icon -->
+          <svg class="h-5 w-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5.5C9 3 5 3.5 4 7c-1 3.5 1 7 2 9 .8 1.6 1 4 2.5 4 1.2 0 1.5-2 2-3.5.3-1 1-1.5 1.5-1.5s1.2.5 1.5 1.5c.5 1.5.8 3.5 2 3.5 1.5 0 1.7-2.4 2.5-4 1-2 3-5.5 2-9-1-3.5-5-4-8-1.5z"/>
+          </svg>
+        </span>
+        <div class="leading-tight">
+          <div class="text-[15px] font-extrabold tracking-tight text-ink-900">Inaraa <span class="logo-mark">Dental</span></div>
+          <div class="text-[10px] uppercase tracking-[0.18em] text-ink-400 font-semibold">Coimbatore</div>
+        </div>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-ink-700">
+        <li><a class="hover:text-brand-700 transition" href="#about">About</a></li>
+        <li><a class="hover:text-brand-700 transition" href="#services">Services</a></li>
+        <li><a class="hover:text-brand-700 transition" href="#why">Why Us</a></li>
+        <li><a class="hover:text-brand-700 transition" href="#testimonials">Reviews</a></li>
+        <li><a class="hover:text-brand-700 transition" href="#gallery">Gallery</a></li>
+        <li><a class="hover:text-brand-700 transition" href="#contact">Find Us</a></li>
+        <li><a class="hover:text-brand-700 transition" href="#book">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2.5">
+        <a href="tel:+916374999899" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full btn-ghost text-sm font-semibold">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.13 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          063749 99899
+        </a>
+        <a href="#book" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full btn-primary text-sm font-semibold">
+          Book Visit
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <button id="navToggle" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl btn-ghost">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="lg:hidden hidden px-4 sm:px-6">
+    <div class="glass rounded-2xl p-4 shadow-card mt-1">
+      <ul class="grid gap-1 text-sm font-semibold text-ink-800">
+        <li><a class="block px-3 py-2.5 rounded-lg hover:bg-mist-100" href="#about">About</a></li>
+        <li><a class="block px-3 py-2.5 rounded-lg hover:bg-mist-100" href="#services">Services</a></li>
+        <li><a class="block px-3 py-2.5 rounded-lg hover:bg-mist-100" href="#why">Why Choose Us</a></li>
+        <li><a class="block px-3 py-2.5 rounded-lg hover:bg-mist-100" href="#testimonials">Reviews</a></li>
+        <li><a class="block px-3 py-2.5 rounded-lg hover:bg-mist-100" href="#gallery">Gallery</a></li>
+        <li><a class="block px-3 py-2.5 rounded-lg hover:bg-mist-100" href="#contact">Find Us</a></li>
+        <li><a class="block px-3 py-2.5 rounded-lg hover:bg-mist-100" href="#book">Contact</a></li>
+      </ul>
+      <div class="grid grid-cols-2 gap-2 mt-3">
+        <a href="tel:+916374999899" class="btn-ghost rounded-xl py-3 text-center text-sm font-semibold">Call Now</a>
+        <a href="#book" class="btn-primary rounded-xl py-3 text-center text-sm font-semibold">Book Visit</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============== HERO ============== -->
+<section id="top" class="relative pt-28 lg:pt-32 pb-20 lg:pb-28 overflow-hidden">
+  <!-- decorative -->
+  <div class="absolute inset-0 bg-grid pointer-events-none"></div>
+  <div class="absolute -top-24 -left-24 h-72 w-72 blob rounded-full"></div>
+  <div class="absolute top-1/3 -right-24 h-80 w-80 blob rounded-full"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <!-- Copy -->
+      <div class="lg:col-span-6 reveal">
+        <span class="eyebrow">
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+          Coimbatore's Trusted Family Dental Clinic
+        </span>
+        <h1 class="mt-5 font-display text-4xl sm:text-5xl lg:text-6xl font-700 font-bold leading-[1.05] tracking-tight text-ink-900">
+          Gentle, advanced <span class="gradient-text">dental care</span> for your whole family.
+        </h1>
+        <p class="mt-5 text-lg text-ink-500 max-w-xl">
+          Pediatric, Cosmetic, Implants & Orthodontics in Coimbatore. Led by Dr. Shruthi Suguna — a women‑led clinic where every visit feels safe, calm and refreshingly modern.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a href="#book" class="btn-primary inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold">
+            Book Appointment
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="tel:+916374999899" class="btn-ghost inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="absolute inset-0 rounded-full bg-emerald-500 anim-pulse-ring"></span>
+              <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500"></span>
+            </span>
+            Call Now: 063749 99899
+          </a>
+        </div>
+
+        <!-- Mini trust row -->
+        <div class="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
+          <div class="flex items-center gap-3">
+            <div class="flex -space-x-2.5">
+              <span class="h-9 w-9 rounded-full ring-2 ring-white avatar-g1 grid place-items-center font-bold text-ink-700 text-xs">AR</span>
+              <span class="h-9 w-9 rounded-full ring-2 ring-white avatar-g2 grid place-items-center font-bold text-ink-700 text-xs">PK</span>
+              <span class="h-9 w-9 rounded-full ring-2 ring-white avatar-g3 grid place-items-center font-bold text-ink-700 text-xs">SM</span>
+              <span class="h-9 w-9 rounded-full ring-2 ring-white avatar-g4 grid place-items-center font-bold text-ink-700 text-xs">VK</span>
+            </div>
+            <div class="text-sm">
+              <div class="flex items-center gap-1 font-bold text-ink-900">
+                4.9
+                <span class="flex">
+                  <svg class="h-4 w-4 star" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+                  <svg class="h-4 w-4 star" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+                  <svg class="h-4 w-4 star" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+                  <svg class="h-4 w-4 star" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+                  <svg class="h-4 w-4 star" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+                </span>
+              </div>
+              <div class="text-ink-400">86 happy reviews on Google</div>
+            </div>
+          </div>
+          <div class="hidden sm:block h-10 w-px bg-ink-300/40"></div>
+          <div class="text-sm">
+            <div class="font-bold text-ink-900">10,000+</div>
+            <div class="text-ink-400">Smiles transformed</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual -->
+      <div class="lg:col-span-6 relative reveal">
+        <div class="relative">
+          <!-- decorative ring -->
+          <div class="absolute -inset-6 rounded-[2.5rem] bg-gradient-to-br from-brand-100 via-white to-ocean-500/10 blur-2xl opacity-70"></div>
+
+          <div class="relative rounded-[2.25rem] overflow-hidden shadow-card border border-white/60 bg-white">
+            <img
+              src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1200&q=80"
+              alt="Dentist gently treating a smiling child patient"
+              class="w-full h-[460px] sm:h-[520px] lg:h-[580px] object-cover"
+              loading="eager" />
+            <!-- gradient veil -->
+            <div class="absolute inset-0 bg-gradient-to-t from-ink-900/30 via-transparent to-transparent"></div>
+
+            <!-- Floating badge: appointment confirmed -->
+            <div class="absolute top-5 left-5 anim-float-rot">
+              <div class="glass rounded-2xl px-3.5 py-3 shadow-soft flex items-center gap-3">
+                <span class="h-9 w-9 rounded-xl bg-emerald-500/15 text-emerald-600 grid place-items-center">
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                </span>
+                <div class="leading-tight">
+                  <div class="text-[11px] font-semibold text-ink-400 uppercase tracking-wider">Appointment</div>
+                  <div class="text-sm font-bold text-ink-900">Confirmed today</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating badge: pediatric -->
+            <div class="absolute bottom-6 left-6 anim-float">
+              <div class="glass rounded-2xl px-4 py-3 shadow-soft flex items-center gap-3">
+                <span class="h-10 w-10 rounded-xl bg-pink-100 text-pink-500 grid place-items-center">
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.35-7-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.65-7 10-7 10z" opacity=".25"/><path d="M12 21s-7-4.35-7-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.65-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                </span>
+                <div class="leading-tight">
+                  <div class="text-[11px] font-semibold text-ink-400 uppercase tracking-wider">Specialty</div>
+                  <div class="text-sm font-bold text-ink-900">Child‑friendly care</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating stat card right -->
+          <div class="absolute -right-3 lg:-right-8 top-16 anim-float-lg hidden sm:block">
+            <div class="bg-white rounded-2xl p-4 shadow-card border border-mist-100 w-56">
+              <div class="flex items-center gap-2 text-amber-500">
+                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+                <span class="ml-auto text-xs font-bold text-ink-700">4.9</span>
+              </div>
+              <p class="mt-2 text-[13px] text-ink-700 leading-snug">"My daughter actually asked when we can go back!"</p>
+              <div class="mt-3 flex items-center gap-2">
+                <span class="h-7 w-7 rounded-full avatar-g1 grid place-items-center text-[10px] font-bold text-ink-700">PR</span>
+                <div class="text-[11px] font-semibold text-ink-500">Priya R. · Parent</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating "Open today" -->
+          <div class="absolute -left-3 lg:-left-6 -bottom-4 anim-float">
+            <div class="bg-white rounded-2xl px-4 py-3 shadow-card border border-mist-100 flex items-center gap-3">
+              <span class="relative flex h-2.5 w-2.5">
+                <span class="absolute inset-0 rounded-full bg-emerald-500 anim-pulse-ring"></span>
+                <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500"></span>
+              </span>
+              <div class="leading-tight">
+                <div class="text-[11px] font-semibold text-ink-400 uppercase tracking-wider">Open today</div>
+                <div class="text-sm font-bold text-ink-900">9:30 AM – 9:00 PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== TRUST BAR ============== -->
+<section class="relative -mt-4 pb-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal-stagger grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 reveal">
+      <!-- 1 -->
+      <div class="lift bg-white rounded-2xl p-5 shadow-soft border border-mist-100 flex items-center gap-4">
+        <div class="icon-wrap h-12 w-12 rounded-xl grid place-items-center">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+        </div>
+        <div>
+          <div class="text-base font-extrabold text-ink-900">4.9 ★ Rated</div>
+          <div class="text-xs text-ink-400">86 Google reviews</div>
+        </div>
+      </div>
+      <!-- 2 -->
+      <div class="lift bg-white rounded-2xl p-5 shadow-soft border border-mist-100 flex items-center gap-4">
+        <div class="icon-wrap h-12 w-12 rounded-xl grid place-items-center">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div>
+          <div class="text-base font-extrabold text-ink-900">Women‑Owned Clinic</div>
+          <div class="text-xs text-ink-400">Led by Dr. Shruthi Suguna</div>
+        </div>
+      </div>
+      <!-- 3 -->
+      <div class="lift bg-white rounded-2xl p-5 shadow-soft border border-mist-100 flex items-center gap-4">
+        <div class="icon-wrap h-12 w-12 rounded-xl grid place-items-center">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </div>
+        <div>
+          <div class="text-base font-extrabold text-ink-900">Child‑Friendly Care</div>
+          <div class="text-xs text-ink-400">Calm, playful, pain‑free</div>
+        </div>
+      </div>
+      <!-- 4 -->
+      <div class="lift bg-white rounded-2xl p-5 shadow-soft border border-mist-100 flex items-center gap-4">
+        <div class="icon-wrap h-12 w-12 rounded-xl grid place-items-center">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06A1.65 1.65 0 0 0 15 19.4a1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09A1.65 1.65 0 0 0 15 4.6a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9c.13.32.2.66.2 1H21a2 2 0 0 1 0 4h-.09c-.34 0-.68.07-1 .2z"/></svg>
+        </div>
+        <div>
+          <div class="text-base font-extrabold text-ink-900">Advanced Equipment</div>
+          <div class="text-xs text-ink-400">Digital X‑ray · Painless tools</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Marquee logos / value pills -->
+    <div class="mt-10 marquee-mask overflow-hidden">
+      <div class="anim-marquee inline-flex gap-10 pr-10 whitespace-nowrap text-ink-400 text-sm font-semibold">
+        <span class="inline-flex items-center gap-2">✦ Sterilised Instruments</span>
+        <span class="inline-flex items-center gap-2">✦ Painless Anaesthesia</span>
+        <span class="inline-flex items-center gap-2">✦ Digital Smile Design</span>
+        <span class="inline-flex items-center gap-2">✦ EMI Available</span>
+        <span class="inline-flex items-center gap-2">✦ Same‑Day Appointments</span>
+        <span class="inline-flex items-center gap-2">✦ Friendly English / Tamil Support</span>
+        <span class="inline-flex items-center gap-2">✦ Child‑Specialist On‑Site</span>
+        <span class="inline-flex items-center gap-2">✦ Sterilised Instruments</span>
+        <span class="inline-flex items-center gap-2">✦ Painless Anaesthesia</span>
+        <span class="inline-flex items-center gap-2">✦ Digital Smile Design</span>
+        <span class="inline-flex items-center gap-2">✦ EMI Available</span>
+        <span class="inline-flex items-center gap-2">✦ Same‑Day Appointments</span>
+        <span class="inline-flex items-center gap-2">✦ Friendly English / Tamil Support</span>
+        <span class="inline-flex items-center gap-2">✦ Child‑Specialist On‑Site</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ABOUT ============== -->
+<section id="about" class="relative py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <!-- Visual -->
+      <div class="lg:col-span-6 relative reveal">
+        <div class="relative grid grid-cols-6 grid-rows-6 gap-3 h-[460px] sm:h-[540px]">
+          <div class="col-span-4 row-span-4 rounded-3xl overflow-hidden shadow-card border border-white/60">
+            <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&q=80" alt="Dr. Shruthi Suguna at her clinic" />
+          </div>
+          <div class="col-span-2 row-span-3 col-start-5 row-start-1 rounded-3xl overflow-hidden shadow-card border border-white/60">
+            <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80" alt="Modern dental equipment" />
+          </div>
+          <div class="col-span-3 row-span-2 col-start-1 row-start-5 rounded-3xl overflow-hidden shadow-card border border-white/60">
+            <img
+              class="w-full h-full object-cover object-center"
+              src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&crop=faces&w=900&h=600&q=80"
+              alt="Smiling patient"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=900&h=600&q=80';" />
+          </div>
+          <div class="col-span-3 row-span-3 col-start-4 row-start-4 rounded-3xl overflow-hidden shadow-card border border-white/60">
+            <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&q=80" alt="Dental consultation" />
+          </div>
+
+          <!-- Floating stat -->
+          <div class="absolute -bottom-6 -left-3 sm:-left-6 anim-float">
+            <div class="bg-white rounded-2xl px-4 py-3.5 shadow-card border border-mist-100 flex items-center gap-3 w-60">
+              <div class="h-12 w-12 rounded-xl bg-gradient-to-br from-brand-500 to-ocean-600 grid place-items-center text-white">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <div class="leading-tight">
+                <div class="text-2xl font-extrabold text-ink-900">12+ yrs</div>
+                <div class="text-xs text-ink-400">Of clinical experience</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copy -->
+      <div class="lg:col-span-6 reveal">
+        <span class="eyebrow">About Inaraa</span>
+        <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-ink-900">
+          A modern dental home built around <span class="gradient-text">comfort & care</span>.
+        </h2>
+        <p class="mt-5 text-ink-500 text-lg leading-relaxed">
+          Inaraa Dental Clinic is a women‑led practice in Singanallur, Coimbatore, founded by
+          <strong class="text-ink-800">Dr. Shruthi Suguna</strong>. From our first visit, we focus on
+          one thing — making dentistry feel calm, transparent and refreshingly modern for you and your kids.
+        </p>
+
+        <ul class="mt-7 grid sm:grid-cols-2 gap-4">
+          <li class="flex items-start gap-3 p-4 rounded-2xl bg-mist-50 border border-mist-100">
+            <span class="h-9 w-9 rounded-lg bg-white grid place-items-center text-brand-700 shadow-soft">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11.5l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+            </span>
+            <div>
+              <div class="font-semibold text-ink-900">Expertise with children</div>
+              <div class="text-sm text-ink-500">Kid‑first communication, distraction kits & reward charts.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-3 p-4 rounded-2xl bg-mist-50 border border-mist-100">
+            <span class="h-9 w-9 rounded-lg bg-white grid place-items-center text-brand-700 shadow-soft">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </span>
+            <div>
+              <div class="font-semibold text-ink-900">Gentle & pain‑free</div>
+              <div class="text-sm text-ink-500">Topical numbing, micro‑needles, music & breaks on demand.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-3 p-4 rounded-2xl bg-mist-50 border border-mist-100">
+            <span class="h-9 w-9 rounded-lg bg-white grid place-items-center text-brand-700 shadow-soft">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+            </span>
+            <div>
+              <div class="font-semibold text-ink-900">Modern equipment</div>
+              <div class="text-sm text-ink-500">Digital X‑rays, intra‑oral cameras & ultrasonic scaling.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-3 p-4 rounded-2xl bg-mist-50 border border-mist-100">
+            <span class="h-9 w-9 rounded-lg bg-white grid place-items-center text-brand-700 shadow-soft">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-12V5l-8-3-8 3v5c0 8 8 12 8 12z"/></svg>
+            </span>
+            <div>
+              <div class="font-semibold text-ink-900">Hygiene first</div>
+              <div class="text-sm text-ink-500">Hospital‑grade autoclave & disposable single‑use kits.</div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a href="#book" class="btn-primary inline-flex items-center gap-2 px-5 py-3 rounded-full font-semibold">Book a consultation</a>
+          <a href="#services" class="btn-ghost inline-flex items-center gap-2 px-5 py-3 rounded-full font-semibold">Explore services →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== SERVICES ============== -->
+<section id="services" class="relative py-20 lg:py-28 bg-gradient-to-b from-white via-mist-50 to-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto text-center reveal">
+      <span class="eyebrow">Our Services</span>
+      <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-ink-900">
+        Every smile, <span class="gradient-text">expertly cared for</span>.
+      </h2>
+      <p class="mt-4 text-ink-500 text-lg">
+        From your child's first visit to a full smile makeover — we offer a complete range of dental treatments under one calm, friendly roof.
+      </p>
+    </div>
+
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6 reveal-stagger reveal">
+      <!-- Service Card Template -->
+      <article class="lift group bg-white rounded-3xl p-7 shadow-soft border border-mist-100 relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 h-40 w-40 bg-brand-100 rounded-full opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+        <div class="relative">
+          <div class="icon-wrap h-14 w-14 rounded-2xl grid place-items-center">
+            <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-7-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.65-7 10-7 10z"/></svg>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-ink-900">Pediatric Dentistry</h3>
+          <p class="mt-2 text-ink-500 text-sm leading-relaxed">Cavity care, fluoride, sealants & gentle first visits in a kid‑friendly room.</p>
+          <a href="#book" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 group-hover:gap-2 transition-all">Book →</a>
+        </div>
+      </article>
+
+      <article class="lift group bg-white rounded-3xl p-7 shadow-soft border border-mist-100 relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 h-40 w-40 bg-brand-100 rounded-full opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+        <div class="relative">
+          <div class="icon-wrap h-14 w-14 rounded-2xl grid place-items-center">
+            <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v8M5 9l7 4 7-4M5 9v8l7 4 7-4V9"/></svg>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-ink-900">Root Canal Treatment</h3>
+          <p class="mt-2 text-ink-500 text-sm leading-relaxed">Single‑sitting RCT with rotary endodontics — virtually painless and precise.</p>
+          <a href="#book" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 group-hover:gap-2 transition-all">Book →</a>
+        </div>
+      </article>
+
+      <article class="lift group bg-white rounded-3xl p-7 shadow-soft border border-mist-100 relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 h-40 w-40 bg-brand-100 rounded-full opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+        <div class="relative">
+          <div class="icon-wrap h-14 w-14 rounded-2xl grid place-items-center">
+            <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21h6M12 3v18M5 8s2-3 7-3 7 3 7 3"/></svg>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-ink-900">Dental Implants</h3>
+          <p class="mt-2 text-ink-500 text-sm leading-relaxed">Permanent tooth replacement with titanium implants — lifelong, natural feel.</p>
+          <a href="#book" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 group-hover:gap-2 transition-all">Book →</a>
+        </div>
+      </article>
+
+      <article class="lift group bg-white rounded-3xl p-7 shadow-soft border border-mist-100 relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 h-40 w-40 bg-brand-100 rounded-full opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+        <div class="relative">
+          <div class="icon-wrap h-14 w-14 rounded-2xl grid place-items-center">
+            <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1z"/></svg>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-ink-900">Smile Makeover</h3>
+          <p class="mt-2 text-ink-500 text-sm leading-relaxed">Veneers, whitening & cosmetic bonding for the smile you've always wanted.</p>
+          <a href="#book" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 group-hover:gap-2 transition-all">Book →</a>
+        </div>
+      </article>
+
+      <article class="lift group bg-white rounded-3xl p-7 shadow-soft border border-mist-100 relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 h-40 w-40 bg-brand-100 rounded-full opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+        <div class="relative">
+          <div class="icon-wrap h-14 w-14 rounded-2xl grid place-items-center">
+            <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h2l3-9 4 18 3-12 2 6h4"/></svg>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-ink-900">Orthodontics & Aligners</h3>
+          <p class="mt-2 text-ink-500 text-sm leading-relaxed">Metal, ceramic braces & invisible aligners for kids, teens and adults.</p>
+          <a href="#book" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 group-hover:gap-2 transition-all">Book →</a>
+        </div>
+      </article>
+
+      <article class="lift group bg-white rounded-3xl p-7 shadow-soft border border-mist-100 relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 h-40 w-40 bg-brand-100 rounded-full opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+        <div class="relative">
+          <div class="icon-wrap h-14 w-14 rounded-2xl grid place-items-center">
+            <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4M3 17l9 4 9-4"/></svg>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-ink-900">Tooth Extraction</h3>
+          <p class="mt-2 text-ink-500 text-sm leading-relaxed">Wisdom teeth & complex extractions with calm sedation options.</p>
+          <a href="#book" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 group-hover:gap-2 transition-all">Book →</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Bottom CTA strip -->
+    <div class="mt-14 reveal">
+      <div class="rounded-3xl p-6 sm:p-8 bg-gradient-to-r from-brand-500 to-ocean-600 text-white flex flex-col sm:flex-row items-start sm:items-center gap-5 sm:gap-8 justify-between shadow-card relative overflow-hidden">
+        <div class="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-white/10 anim-spin-slow"></div>
+        <div class="relative">
+          <h3 class="text-xl sm:text-2xl font-bold">Not sure what treatment you need?</h3>
+          <p class="text-white/85 mt-1 text-sm sm:text-base">Get a free 10‑min consultation and digital X‑ray review with Dr. Shruthi.</p>
+        </div>
+        <div class="relative flex gap-3 flex-wrap">
+          <a href="#book" class="bg-white text-brand-700 hover:bg-mist-100 transition px-5 py-3 rounded-full font-bold inline-flex items-center gap-2">Book Free Consultation</a>
+          <a href="tel:+916374999899" class="border border-white/40 hover:bg-white/10 transition px-5 py-3 rounded-full font-semibold inline-flex items-center gap-2">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.13 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== WHY CHOOSE US ============== -->
+<section id="why" class="relative py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+      <div class="lg:col-span-5 lg:sticky lg:top-28 reveal">
+        <span class="eyebrow">Why families choose Inaraa</span>
+        <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-ink-900">
+          Five reasons we're <span class="gradient-text">Coimbatore's favourite</span> family clinic.
+        </h2>
+        <p class="mt-5 text-ink-500 text-lg">
+          We obsess over the details that make a dental visit feel different — from the welcome you get at the door, to the after‑care call the next day.
+        </p>
+        <div class="mt-8 grid grid-cols-3 gap-4">
+          <div class="rounded-2xl bg-white border border-mist-100 p-4 text-center shadow-soft">
+            <div class="text-2xl font-extrabold text-ink-900">98%</div>
+            <div class="text-[11px] uppercase tracking-wider text-ink-400 font-semibold mt-1">Success Rate</div>
+          </div>
+          <div class="rounded-2xl bg-white border border-mist-100 p-4 text-center shadow-soft">
+            <div class="text-2xl font-extrabold text-ink-900">10K+</div>
+            <div class="text-[11px] uppercase tracking-wider text-ink-400 font-semibold mt-1">Patients</div>
+          </div>
+          <div class="rounded-2xl bg-white border border-mist-100 p-4 text-center shadow-soft">
+            <div class="text-2xl font-extrabold text-ink-900">4.9★</div>
+            <div class="text-[11px] uppercase tracking-wider text-ink-400 font-semibold mt-1">Avg Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 reveal-stagger reveal">
+        <!-- Timeline list -->
+        <ol class="relative border-l-2 border-dashed border-mist-200 ml-3 sm:ml-4 space-y-6">
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[11px] top-1 h-5 w-5 rounded-full bg-gradient-to-br from-brand-500 to-ocean-600 ring-4 ring-white"></span>
+            <div class="lift bg-white rounded-2xl p-5 sm:p-6 border border-mist-100 shadow-soft">
+              <div class="flex items-center gap-3">
+                <div class="icon-wrap h-11 w-11 rounded-xl grid place-items-center">
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-ink-900">Gentle care for kids</h3>
+              </div>
+              <p class="mt-3 text-ink-500 text-sm sm:text-base">Tell‑show‑do technique, cartoon ceiling, and a "no surprise" promise — your child knows exactly what's happening, every step.</p>
+            </div>
+          </li>
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[11px] top-1 h-5 w-5 rounded-full bg-gradient-to-br from-brand-500 to-ocean-600 ring-4 ring-white"></span>
+            <div class="lift bg-white rounded-2xl p-5 sm:p-6 border border-mist-100 shadow-soft">
+              <div class="flex items-center gap-3">
+                <div class="icon-wrap h-11 w-11 rounded-xl grid place-items-center">
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 22a8 8 0 0 1 16 0"/></svg>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-ink-900">Experienced doctor</h3>
+              </div>
+              <p class="mt-3 text-ink-500 text-sm sm:text-base">Dr. Shruthi Suguna brings 12+ years of experience across pediatric, cosmetic and implant dentistry.</p>
+            </div>
+          </li>
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[11px] top-1 h-5 w-5 rounded-full bg-gradient-to-br from-brand-500 to-ocean-600 ring-4 ring-white"></span>
+            <div class="lift bg-white rounded-2xl p-5 sm:p-6 border border-mist-100 shadow-soft">
+              <div class="flex items-center gap-3">
+                <div class="icon-wrap h-11 w-11 rounded-xl grid place-items-center">
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-ink-900">Modern, hygienic clinic</h3>
+              </div>
+              <p class="mt-3 text-ink-500 text-sm sm:text-base">Hospital‑grade sterilisation, HEPA air filtration and disposable single‑use kits at every chair.</p>
+            </div>
+          </li>
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[11px] top-1 h-5 w-5 rounded-full bg-gradient-to-br from-brand-500 to-ocean-600 ring-4 ring-white"></span>
+            <div class="lift bg-white rounded-2xl p-5 sm:p-6 border border-mist-100 shadow-soft">
+              <div class="flex items-center gap-3">
+                <div class="icon-wrap h-11 w-11 rounded-xl grid place-items-center">
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20l9-9-3-3-9 9-3-3-3 3 9 9z"/></svg>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-ink-900">Personalised treatment plans</h3>
+              </div>
+              <p class="mt-3 text-ink-500 text-sm sm:text-base">No upselling — we present transparent options at every budget so you choose what's right for you.</p>
+            </div>
+          </li>
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[11px] top-1 h-5 w-5 rounded-full bg-gradient-to-br from-brand-500 to-ocean-600 ring-4 ring-white"></span>
+            <div class="lift bg-white rounded-2xl p-5 sm:p-6 border border-mist-100 shadow-soft">
+              <div class="flex items-center gap-3">
+                <div class="icon-wrap h-11 w-11 rounded-xl grid place-items-center">
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4l-10 10-3-3"/></svg>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-ink-900">Outstanding success rate</h3>
+              </div>
+              <p class="mt-3 text-ink-500 text-sm sm:text-base">98% case success across implants, RCT and orthodontics — backed by 1‑year follow‑up care.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== TESTIMONIALS ============== -->
+<section id="testimonials" class="relative py-20 lg:py-28 bg-gradient-to-b from-mist-50 via-white to-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-5 reveal">
+      <div class="max-w-2xl">
+        <span class="eyebrow">Patient Stories</span>
+        <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-ink-900">
+          Loved by <span class="gradient-text">families across Coimbatore</span>.
+        </h2>
+        <p class="mt-3 text-ink-500 text-lg">Real reviews from real parents and patients.</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <button id="prevT" aria-label="Previous testimonial" class="h-11 w-11 grid place-items-center rounded-full btn-ghost">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <button id="nextT" aria-label="Next testimonial" class="h-11 w-11 grid place-items-center rounded-full btn-primary">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mt-10 overflow-hidden reveal">
+      <div id="tTrack" class="t-track">
+        <!-- Each card has fixed responsive width -->
+        <article class="t-card shrink-0 w-[88%] sm:w-[60%] lg:w-[32%] bg-white rounded-3xl p-7 shadow-card border border-mist-100">
+          <div class="flex items-center gap-1 star">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+          </div>
+          <p class="mt-4 text-ink-700 leading-relaxed">"My 5‑year‑old usually cries at clinics — but Dr. Shruthi made him laugh through the entire filling. We're never going anywhere else."</p>
+          <div class="mt-6 flex items-center gap-3">
+            <span class="h-11 w-11 rounded-full avatar-g1 grid place-items-center font-bold text-ink-700">PR</span>
+            <div>
+              <div class="font-bold text-ink-900">Priya Ramesh</div>
+              <div class="text-xs text-ink-400">Parent · Saravanampatti</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="t-card shrink-0 w-[88%] sm:w-[60%] lg:w-[32%] bg-white rounded-3xl p-7 shadow-card border border-mist-100">
+          <div class="flex items-center gap-1 star">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+          </div>
+          <p class="mt-4 text-ink-700 leading-relaxed">"Got my single‑sitting RCT done last month. Zero pain, zero drama, and the explanation was incredibly clear. Strongly recommend."</p>
+          <div class="mt-6 flex items-center gap-3">
+            <span class="h-11 w-11 rounded-full avatar-g2 grid place-items-center font-bold text-ink-700">VK</span>
+            <div>
+              <div class="font-bold text-ink-900">Vignesh K.</div>
+              <div class="text-xs text-ink-400">Software Engineer · Singanallur</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="t-card shrink-0 w-[88%] sm:w-[60%] lg:w-[32%] bg-white rounded-3xl p-7 shadow-card border border-mist-100">
+          <div class="flex items-center gap-1 star">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+          </div>
+          <p class="mt-4 text-ink-700 leading-relaxed">"My implant journey took 4 months and Dr. Shruthi guided me through every milestone. The clinic feels more like a spa than a dental hospital."</p>
+          <div class="mt-6 flex items-center gap-3">
+            <span class="h-11 w-11 rounded-full avatar-g3 grid place-items-center font-bold text-ink-700">SM</span>
+            <div>
+              <div class="font-bold text-ink-900">Sumathi Manikandan</div>
+              <div class="text-xs text-ink-400">Patient · Ramanathapuram</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="t-card shrink-0 w-[88%] sm:w-[60%] lg:w-[32%] bg-white rounded-3xl p-7 shadow-card border border-mist-100">
+          <div class="flex items-center gap-1 star">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+          </div>
+          <p class="mt-4 text-ink-700 leading-relaxed">"Finally got my smile makeover done. The before/after is unreal. The team is patient, kind and doesn't rush you into anything."</p>
+          <div class="mt-6 flex items-center gap-3">
+            <span class="h-11 w-11 rounded-full avatar-g4 grid place-items-center font-bold text-ink-700">AR</span>
+            <div>
+              <div class="font-bold text-ink-900">Aishwarya R.</div>
+              <div class="text-xs text-ink-400">Marketing Lead · RS Puram</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="t-card shrink-0 w-[88%] sm:w-[60%] lg:w-[32%] bg-white rounded-3xl p-7 shadow-card border border-mist-100">
+          <div class="flex items-center gap-1 star">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.39 4.84L20 7.6l-4 3.9.94 5.5L12 14.77 7.06 17l.94-5.5-4-3.9 5.61-.76z"/></svg>
+          </div>
+          <p class="mt-4 text-ink-700 leading-relaxed">"My wisdom tooth surgery was over before I could even feel anxious. Affordable, friendly, and the after‑care call was a beautiful touch."</p>
+          <div class="mt-6 flex items-center gap-3">
+            <span class="h-11 w-11 rounded-full avatar-g5 grid place-items-center font-bold text-ink-700">PK</span>
+            <div>
+              <div class="font-bold text-ink-900">Prakash Kumar</div>
+              <div class="text-xs text-ink-400">Patient · Peelamedu</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Pagination dots -->
+    <div id="tDots" class="mt-8 flex justify-center gap-2"></div>
+  </div>
+</section>
+
+<!-- ============== GALLERY ============== -->
+<section id="gallery" class="relative py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl reveal">
+      <span class="eyebrow">Inside the clinic</span>
+      <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-ink-900">
+        A space designed for <span class="gradient-text">calm & comfort</span>.
+      </h2>
+      <p class="mt-3 text-ink-500 text-lg">Take a peek inside Inaraa — a quiet, modern clinic built around you.</p>
+    </div>
+
+    <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 reveal">
+      <div class="gallery-item group relative rounded-3xl overflow-hidden shadow-soft border border-mist-100 col-span-2 lg:col-span-2 row-span-2 aspect-[4/5] lg:aspect-auto lg:h-[460px]">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" alt="Modern dental treatment room" class="w-full h-full object-cover" />
+        <div class="absolute inset-x-0 bottom-0 p-4 sm:p-6 bg-gradient-to-t from-ink-900/70 to-transparent text-white">
+          <div class="text-xs uppercase tracking-widest text-white/70 font-semibold">01</div>
+          <div class="text-lg font-bold">Treatment suite</div>
+        </div>
+      </div>
+      <div class="gallery-item group relative rounded-3xl overflow-hidden shadow-soft border border-mist-100 aspect-square">
+        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=600&q=80" alt="Pediatric corner" class="w-full h-full object-cover" />
+        <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-ink-900/70 to-transparent text-white">
+          <div class="text-sm font-bold">Pediatric corner</div>
+        </div>
+      </div>
+      <div class="gallery-item group relative rounded-3xl overflow-hidden shadow-soft border border-mist-100 aspect-square">
+        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80" alt="Sterilisation area" class="w-full h-full object-cover" />
+        <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-ink-900/70 to-transparent text-white">
+          <div class="text-sm font-bold">Sterilisation</div>
+        </div>
+      </div>
+      <div class="gallery-item group relative rounded-3xl overflow-hidden shadow-soft border border-mist-100 aspect-square">
+        <img src="https://images.unsplash.com/photo-1629909615957-be38d48fbbe4?auto=format&fit=crop&w=600&q=80" alt="Welcome lounge and reception" class="w-full h-full object-cover" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=600&q=80';" />
+        <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-ink-900/70 to-transparent text-white">
+          <div class="text-sm font-bold">Welcome lounge</div>
+        </div>
+      </div>
+      <div class="gallery-item group relative rounded-3xl overflow-hidden shadow-soft border border-mist-100 aspect-square">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80" alt="Doctor consultation" class="w-full h-full object-cover" />
+        <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-ink-900/70 to-transparent text-white">
+          <div class="text-sm font-bold">Consult room</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== BOOKING ============== -->
+<section id="book" class="relative py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="rounded-[2.25rem] bg-gradient-to-br from-ink-900 via-ink-800 to-ink-900 text-white relative overflow-hidden shadow-card">
+      <!-- decorative -->
+      <div class="absolute -right-32 -top-32 h-80 w-80 rounded-full bg-brand-500/30 blur-3xl"></div>
+      <div class="absolute -left-32 -bottom-32 h-80 w-80 rounded-full bg-ocean-500/30 blur-3xl"></div>
+      <div class="absolute inset-0 bg-grid opacity-10"></div>
+
+      <div class="relative grid lg:grid-cols-12 gap-10 lg:gap-12 p-7 sm:p-10 lg:p-14">
+        <div class="lg:col-span-5 reveal">
+          <span class="inline-flex items-center gap-2 text-[12px] tracking-[0.2em] uppercase font-bold text-brand-200">Book your visit</span>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+            Tell us a little about you. We'll handle the rest.
+          </h2>
+          <p class="mt-4 text-white/70 text-base sm:text-lg">
+            Same‑day appointments often available. Our front desk will confirm your slot within minutes.
+          </p>
+
+          <ul class="mt-8 space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <span class="h-8 w-8 rounded-lg bg-white/10 grid place-items-center text-brand-200">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+              </span>
+              <span><strong class="text-white">Free 10‑min consultation</strong><span class="text-white/60"> · Digital X‑ray review on the house.</span></span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="h-8 w-8 rounded-lg bg-white/10 grid place-items-center text-brand-200">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+              </span>
+              <span><strong class="text-white">Transparent pricing</strong><span class="text-white/60"> · Get a written estimate before you commit.</span></span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="h-8 w-8 rounded-lg bg-white/10 grid place-items-center text-brand-200">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+              </span>
+              <span><strong class="text-white">EMI available</strong><span class="text-white/60"> · For implants, aligners & smile makeovers.</span></span>
+            </li>
+          </ul>
+
+          <div class="mt-10 flex items-center gap-4 text-white/70">
+            <div class="flex -space-x-2.5">
+              <span class="h-10 w-10 rounded-full ring-2 ring-ink-900 avatar-g1 grid place-items-center font-bold text-ink-700 text-xs">AR</span>
+              <span class="h-10 w-10 rounded-full ring-2 ring-ink-900 avatar-g2 grid place-items-center font-bold text-ink-700 text-xs">PK</span>
+              <span class="h-10 w-10 rounded-full ring-2 ring-ink-900 avatar-g3 grid place-items-center font-bold text-ink-700 text-xs">SM</span>
+            </div>
+            <div class="text-sm">
+              <div class="font-bold text-white">10,000+ smiles</div>
+              <div>booked at Inaraa</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 reveal">
+          <form id="bookForm" class="bg-white text-ink-800 rounded-3xl p-6 sm:p-8 shadow-card">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-1.5">Full name</label>
+                <input required type="text" placeholder="e.g. Aishwarya Rajan" class="field w-full rounded-xl px-4 py-3.5" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-1.5">Phone number</label>
+                <input required type="tel" pattern="[0-9 +()-]{7,}" placeholder="+91 98xxxxxxxx" class="field w-full rounded-xl px-4 py-3.5" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-1.5">Email (optional)</label>
+                <input type="email" placeholder="you@example.com" class="field w-full rounded-xl px-4 py-3.5" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-1.5">Treatment type</label>
+                <select required class="field w-full rounded-xl px-4 py-3.5">
+                  <option value="">Select a treatment</option>
+                  <option>Pediatric Dentistry</option>
+                  <option>Root Canal Treatment</option>
+                  <option>Dental Implants</option>
+                  <option>Smile Makeover / Cosmetic</option>
+                  <option>Orthodontics / Aligners</option>
+                  <option>Tooth Extraction</option>
+                  <option>General check‑up & cleaning</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-1.5">Preferred date</label>
+                <input required type="date" class="field w-full rounded-xl px-4 py-3.5" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-1.5">Anything we should know? (optional)</label>
+                <textarea rows="3" placeholder="e.g. My child is 6 and a bit nervous." class="field w-full rounded-xl px-4 py-3.5 resize-none"></textarea>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
+              <button type="submit" class="btn-primary inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full font-bold w-full sm:w-auto">
+                Book Your Visit Now
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+              <div class="flex items-center gap-3 text-xs text-ink-400">
+                <div class="flex items-center gap-1.5">
+                  <svg class="h-4 w-4 text-emerald-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-12V5l-8-3-8 3v5c0 8 8 12 8 12z"/><path d="M9 12l2 2 4-4"/></svg>
+                  100% private
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <svg class="h-4 w-4 text-emerald-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                  No spam, ever
+                </div>
+              </div>
+            </div>
+
+            <div id="bookSuccess" class="hidden mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-sm font-semibold">
+              Thanks — your request was received. Our team will call you back within 30 minutes.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CONTACT / LOCATION ============== -->
+<section id="contact" class="relative py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 items-stretch">
+      <div class="lg:col-span-5 reveal">
+        <span class="eyebrow">Visit Us</span>
+        <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-ink-900">
+          Find us in <span class="gradient-text">Singanallur, Coimbatore</span>.
+        </h2>
+        <p class="mt-3 text-ink-500 text-lg">Drop by, call us, or send a message — we're here for you.</p>
+
+        <div class="mt-8 space-y-4">
+          <div class="flex items-start gap-4 p-5 rounded-2xl bg-white border border-mist-100 shadow-soft">
+            <div class="icon-wrap h-12 w-12 rounded-xl grid place-items-center shrink-0">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-ink-400 font-bold">Address</div>
+              <div class="mt-1 font-semibold text-ink-900">Inaraa Dental Clinic</div>
+              <div class="text-ink-500 text-sm">2nd Floor, Guru Govindaam Square,<br/>Trichy Rd, Singanallur, Coimbatore — 641005</div>
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Inaraa+Dental+Clinic+Singanallur+Coimbatore" class="inline-flex items-center gap-1 mt-2 text-sm font-bold text-brand-700 hover:gap-2 transition-all">Open in Google Maps →</a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-5 rounded-2xl bg-white border border-mist-100 shadow-soft">
+            <div class="icon-wrap h-12 w-12 rounded-xl grid place-items-center shrink-0">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.13 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-ink-400 font-bold">Phone</div>
+              <a href="tel:+916374999899" class="mt-1 font-bold text-ink-900 text-lg hover:text-brand-700 transition">063749 99899</a>
+              <div class="text-ink-500 text-sm">Tap to call · We pick up in &lt; 30 seconds</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-5 rounded-2xl bg-white border border-mist-100 shadow-soft">
+            <div class="icon-wrap h-12 w-12 rounded-xl grid place-items-center shrink-0">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-ink-400 font-bold">Opening hours</div>
+              <ul class="mt-1.5 text-sm text-ink-600 space-y-1">
+                <li class="flex justify-between gap-6"><span>Monday – Saturday</span><span class="font-bold text-ink-900">9:30 AM – 9:00 PM</span></li>
+                <li class="flex justify-between gap-6"><span>Sunday</span><span class="font-bold text-ink-900">10:00 AM – 2:00 PM</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 reveal">
+        <div class="rounded-3xl overflow-hidden shadow-card border border-mist-100 h-full min-h-[420px] relative">
+          <iframe
+            class="w-full h-full min-h-[420px]"
+            src="https://www.google.com/maps?q=Singanallur+Coimbatore&output=embed"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+          <!-- floating address card overlay -->
+          <div class="absolute left-4 bottom-4 sm:left-6 sm:bottom-6 max-w-xs">
+            <div class="glass rounded-2xl p-4 shadow-card">
+              <div class="text-[11px] uppercase tracking-wider text-ink-400 font-bold">Inaraa Dental</div>
+              <div class="text-sm font-bold text-ink-900 mt-0.5">Singanallur, Coimbatore</div>
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Inaraa+Dental+Clinic+Singanallur+Coimbatore" class="text-xs font-bold text-brand-700 mt-1 inline-block">Get directions →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="relative bg-ink-900 text-white pt-20 pb-32 sm:pb-12 mt-10 overflow-hidden">
+  <div class="absolute -top-20 -right-20 h-80 w-80 rounded-full bg-brand-500/10 blur-3xl"></div>
+  <div class="absolute -bottom-32 -left-32 h-80 w-80 rounded-full bg-ocean-500/10 blur-3xl"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4">
+        <a href="#top" class="flex items-center gap-2.5">
+          <span class="relative inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-ocean-600">
+            <svg class="h-5 w-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5C9 3 5 3.5 4 7c-1 3.5 1 7 2 9 .8 1.6 1 4 2.5 4 1.2 0 1.5-2 2-3.5.3-1 1-1.5 1.5-1.5s1.2.5 1.5 1.5c.5 1.5.8 3.5 2 3.5 1.5 0 1.7-2.4 2.5-4 1-2 3-5.5 2-9-1-3.5-5-4-8-1.5z"/></svg>
+          </span>
+          <div class="leading-tight">
+            <div class="text-base font-extrabold tracking-tight text-white">Inaraa Dental</div>
+            <div class="text-[10px] uppercase tracking-[0.18em] text-white/50 font-semibold">Coimbatore</div>
+          </div>
+        </a>
+        <p class="mt-5 text-white/65 text-sm leading-relaxed max-w-sm">
+          A women‑led, family‑first dental clinic in Singanallur — gentle care, modern equipment, transparent pricing.
+        </p>
+        <div class="mt-6 flex items-center gap-3">
+          <a target="_blank" rel="noopener" href="https://instagram.com" aria-label="Instagram" class="h-10 w-10 grid place-items-center rounded-xl bg-white/5 hover:bg-white/10 transition border border-white/10">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="tel:+916374999899" aria-label="Call" class="h-10 w-10 grid place-items-center rounded-xl bg-white/5 hover:bg-white/10 transition border border-white/10">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.13 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <a target="_blank" rel="noopener" href="https://wa.me/916374999899" aria-label="WhatsApp" class="h-10 w-10 grid place-items-center rounded-xl bg-white/5 hover:bg-white/10 transition border border-white/10">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4.06A11 11 0 0 0 3.5 18.5L2 22l3.6-1.45A11 11 0 1 0 20 4.06zM12.05 20a8 8 0 0 1-4.07-1.11l-.29-.17-2.14.86.86-2.09-.19-.31A8 8 0 1 1 12.05 20zm4.4-5.7c-.24-.12-1.42-.7-1.64-.78s-.38-.12-.54.12-.62.78-.76.94-.28.18-.52.06a6.55 6.55 0 0 1-1.93-1.19 7.13 7.13 0 0 1-1.33-1.66c-.14-.24 0-.37.1-.49s.24-.28.36-.42a1.71 1.71 0 0 0 .24-.4.45.45 0 0 0 0-.43c-.06-.12-.54-1.3-.74-1.78s-.39-.4-.54-.41h-.46a.88.88 0 0 0-.64.3 2.7 2.7 0 0 0-.84 2c0 1.18.86 2.32 1 2.48s1.69 2.58 4.1 3.62a13.6 13.6 0 0 0 1.37.51 3.3 3.3 0 0 0 1.51.1 2.47 2.47 0 0 0 1.62-1.14 2 2 0 0 0 .14-1.14c-.06-.1-.22-.16-.46-.28z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2">
+        <div class="text-xs uppercase tracking-widest text-white/50 font-bold">Quick links</div>
+        <ul class="mt-4 space-y-2 text-sm text-white/75">
+          <li><a class="hover:text-white transition" href="#about">About</a></li>
+          <li><a class="hover:text-white transition" href="#services">Services</a></li>
+          <li><a class="hover:text-white transition" href="#why">Why us</a></li>
+          <li><a class="hover:text-white transition" href="#testimonials">Reviews</a></li>
+          <li><a class="hover:text-white transition" href="#gallery">Gallery</a></li>
+          <li><a class="hover:text-white transition" href="#book">Book visit</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3">
+        <div class="text-xs uppercase tracking-widest text-white/50 font-bold">Services</div>
+        <ul class="mt-4 space-y-2 text-sm text-white/75">
+          <li>Pediatric Dentistry</li>
+          <li>Root Canal Treatment</li>
+          <li>Dental Implants</li>
+          <li>Smile Makeover</li>
+          <li>Orthodontics & Aligners</li>
+          <li>Tooth Extraction</li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3">
+        <div class="text-xs uppercase tracking-widest text-white/50 font-bold">Get in touch</div>
+        <ul class="mt-4 space-y-3 text-sm text-white/75">
+          <li class="flex items-start gap-2"><svg class="h-4 w-4 mt-0.5 text-brand-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>2nd Floor, Guru Govindaam Square,<br/>Trichy Rd, Singanallur, Coimbatore</span></li>
+          <li class="flex items-center gap-2"><svg class="h-4 w-4 text-brand-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.13 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a class="hover:text-white" href="tel:+916374999899">063749 99899</a></li>
+          <li class="flex items-center gap-2"><svg class="h-4 w-4 text-brand-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Mon – Sat · 9:30 AM – 9:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-14 pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-white/55">
+      <div>© <span id="year"></span> Inaraa Dental Clinic. All rights reserved.</div>
+      <div class="flex items-center gap-5">
+        <a href="#" class="hover:text-white">Privacy</a>
+        <a href="#" class="hover:text-white">Terms</a>
+        <span class="opacity-60">Crafted with care in Coimbatore.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============== STICKY MOBILE CTA ============== -->
+<div class="lg:hidden fixed inset-x-0 bottom-0 z-40 mobile-cta">
+  <div class="bg-white/95 backdrop-blur border-t border-mist-100 px-3 py-3 grid grid-cols-2 gap-2.5 safe-bottom">
+    <a href="tel:+916374999899" class="btn-ghost rounded-full py-3 text-center text-sm font-bold inline-flex items-center justify-center gap-2">
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.13 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call Now
+    </a>
+    <a href="#book" class="btn-primary rounded-full py-3 text-center text-sm font-bold inline-flex items-center justify-center gap-2">
+      Book Visit
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- ============== SCRIPTS ============== -->
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile menu toggle
+  const navToggle = document.getElementById('navToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  navToggle?.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+  mobileMenu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+  // Header on scroll
+  const siteHeader = document.getElementById('siteHeader');
+  const onScroll = () => {
+    if (window.scrollY > 8) siteHeader.classList.add('header-scrolled');
+    else siteHeader.classList.remove('header-scrolled');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => io.observe(el));
+
+  // Testimonial slider
+  const track = document.getElementById('tTrack');
+  const cards = track ? Array.from(track.children) : [];
+  const prevT = document.getElementById('prevT');
+  const nextT = document.getElementById('nextT');
+  const tDots = document.getElementById('tDots');
+  let tIndex = 0;
+
+  function getPerView() {
+    if (window.innerWidth >= 1024) return 3;
+    if (window.innerWidth >= 640) return 2;
+    return 1;
+  }
+
+  function update() {
+    if (!track || cards.length === 0) return;
+    const perView = getPerView();
+    const maxIndex = Math.max(0, cards.length - perView);
+    if (tIndex > maxIndex) tIndex = maxIndex;
+    const cardWidth = cards[0].getBoundingClientRect().width + 20; // 20 = gap
+    track.style.transform = `translateX(-${tIndex * cardWidth}px)`;
+    // dots
+    if (tDots) {
+      tDots.innerHTML = '';
+      for (let i = 0; i <= maxIndex; i++) {
+        const d = document.createElement('button');
+        d.className = 'h-2 rounded-full transition-all ' + (i === tIndex ? 'w-8 bg-gradient-to-r from-brand-500 to-ocean-600' : 'w-2 bg-ink-300/60 hover:bg-ink-400');
+        d.setAttribute('aria-label', 'Go to slide ' + (i+1));
+        d.addEventListener('click', () => { tIndex = i; update(); });
+        tDots.appendChild(d);
+      }
+    }
+  }
+  prevT?.addEventListener('click', () => { tIndex = Math.max(0, tIndex - 1); update(); });
+  nextT?.addEventListener('click', () => {
+    const perView = getPerView();
+    const maxIndex = Math.max(0, cards.length - perView);
+    tIndex = Math.min(maxIndex, tIndex + 1);
+    update();
+  });
+  window.addEventListener('resize', update);
+  update();
+
+  // Auto-advance testimonials
+  let tTimer = setInterval(() => {
+    const perView = getPerView();
+    const maxIndex = Math.max(0, cards.length - perView);
+    tIndex = tIndex >= maxIndex ? 0 : tIndex + 1;
+    update();
+  }, 5500);
+  // Pause on hover
+  track?.addEventListener('mouseenter', () => clearInterval(tTimer));
+  track?.addEventListener('mouseleave', () => {
+    tTimer = setInterval(() => {
+      const perView = getPerView();
+      const maxIndex = Math.max(0, cards.length - perView);
+      tIndex = tIndex >= maxIndex ? 0 : tIndex + 1;
+      update();
+    }, 5500);
+  });
+
+  // Booking form
+  const bookForm = document.getElementById('bookForm');
+  const bookSuccess = document.getElementById('bookSuccess');
+  bookForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    bookSuccess.classList.remove('hidden');
+    bookForm.querySelectorAll('input, select, textarea').forEach(el => {
+      if (el.type !== 'submit') el.value = '';
+    });
+    setTimeout(() => bookSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' }), 100);
+  });
+
+  // Set date min to today
+  const dateInput = bookForm?.querySelector('input[type="date"]');
+  if (dateInput) {
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.min = today;
+  }
+</script>
+</body>
+</html>
